@@ -1,0 +1,6 @@
+From: Support <help@micros0ft.example>
+Reply-To: other@external.example
+Subject: Urgent account suspended
+Authentication-Results: gateway.example; spf=fail; dkim=fail; dmarc=fail
+
+Verify your password immediately at http://micros0ft.example/login
